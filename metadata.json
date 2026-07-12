@@ -1,0 +1,6 @@
+{
+  "name": "English Practice Notes",
+  "description": "A daily diary for English practice with AI-powered grammar and vocabulary corrections.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
